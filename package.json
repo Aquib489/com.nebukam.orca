@@ -28,7 +28,9 @@
   },
   "gitDependencies": {
     "com.nebukam.common": "https://github.com/Nebukam/com.nebukam.common.git#0.1.7",
-    "com.nebukam.job-assist": "https://github.com/Nebukam/com.nebukam.job-assist.git#1.1.6"
+    "com.nebukam.job-assist": "https://github.com/Nebukam/com.nebukam.job-assist.git#1.1.6",
+	"com.nebukam.beacon": "https://github.com/Nebukam/com.nebukam.beacon.git#0.0.7",
+	"com.nebukam.beacon.orca": "https://github.com/Nebukam/com.nebukam.beacon-orca.git#0.0.5"
   },
   "samples": [
     {
